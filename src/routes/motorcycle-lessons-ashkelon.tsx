@@ -100,7 +100,7 @@ function Page() {
         { to: "/motorcycle-license-a-ashkelon", title: "רישיון A – ללא הגבלה" },
         { to: "/motorcycle-license-process", title: "איך מוציאים רישיון" },
         { to: "/motorcycle-test-ashkelon", title: "טסט לאופנוע – מה מצפה לך" },
-        { to: "/car-lessons-ashkelon", title: "שיעורי רכב באשקלון" },
+        { to: "/car-lessons-holon-bat-yam", title: "שיעורי רכב בחולון ובבת ים" },
       ]}
     />
   );
