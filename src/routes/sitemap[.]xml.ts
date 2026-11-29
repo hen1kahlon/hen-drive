@@ -7,7 +7,7 @@ import { BLOG_POSTS } from "@/lib/blog";
 const entries = [
   { path: "/", changefreq: "weekly", priority: "1.0" },
   { path: "/motorcycle-lessons-ashkelon", changefreq: "weekly", priority: "0.9" },
-  { path: "/car-lessons-ashkelon", changefreq: "weekly", priority: "0.9" },
+  { path: "/car-lessons-holon-bat-yam", changefreq: "weekly", priority: "0.9" },
   { path: "/motorcycle-license-a2-ashkelon", changefreq: "monthly", priority: "0.8" },
   { path: "/motorcycle-license-a1-ashkelon", changefreq: "monthly", priority: "0.8" },
   { path: "/motorcycle-license-a-ashkelon", changefreq: "monthly", priority: "0.8" },
