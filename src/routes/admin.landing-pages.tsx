@@ -23,7 +23,7 @@ type Row = {
 const ICONS = ["bike", "car", "shield", "grad", "trophy"];
 
 const LABELS: Record<string, string> = {
-  "car-lessons-ashkelon": "שיעורי רכב",
+  "car-lessons-holon-bat-yam": "שיעורי רכב (חולון / בת ים)",
   "motorcycle-lessons-ashkelon": "שיעורי אופנוע (A / A1 / A2)",
 };
 
