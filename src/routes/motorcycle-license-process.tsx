@@ -43,7 +43,7 @@ function Page() {
         { to: "/motorcycle-test-ashkelon", title: "טסט לאופנוע – מה מצפה לך" },
         { to: "/motorcycle-license-a2-ashkelon", title: "רישיון A2 – מגיל 16" },
         { to: "/motorcycle-license-a1-ashkelon", title: "רישיון A1 – מגיל 18" },
-        { to: "/car-lessons-ashkelon", title: "שיעורי רכב באשקלון" },
+        { to: "/car-lessons-holon-bat-yam", title: "שיעורי רכב בחולון ובבת ים" },
       ]}
     >
       <a href="https://govforms.gov.il/mw/forms/RishumTheory@mot.gov.il" target="_blank" rel="noopener noreferrer"
