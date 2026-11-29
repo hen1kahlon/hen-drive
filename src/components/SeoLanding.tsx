@@ -134,7 +134,7 @@ export default function SeoLanding(initial: SeoLandingProps) {
           </div>
           <div className="mt-6 flex flex-wrap justify-center gap-4 text-xs text-muted-foreground">
             <span className="inline-flex items-center gap-1"><MapPin size={12} /> אשקלון והסביבה</span>
-            <span className="inline-flex items-center gap-1"><Star size={12} className="fill-[#FBBC04] text-[#FBBC04]" /> 5.0 בגוגל</span>
+            <span className="inline-flex items-center gap-1"><Star size={12} className="fill-[#FBBC04] text-[#FBBC04]" /> מומלץ בגוגל ובאיזי</span>
             <span className="inline-flex items-center gap-1"><Trophy size={12} /> 95% טסט ראשון</span>
           </div>
         </div>
@@ -215,13 +215,12 @@ export default function SeoLanding(initial: SeoLandingProps) {
       <section className="px-4 py-10 sm:py-14 bg-white/[0.02]">
         <div className="max-w-5xl mx-auto">
           <div className="mx-auto mb-6 max-w-lg rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-center">
-            <div className="flex items-center justify-center gap-2 mb-1" aria-label="דירוג 5 כוכבים">
+            <div className="flex items-center justify-center gap-2 mb-1" aria-label="המלצות תלמידים">
               {[...Array(5)].map((_, k) => (
                 <Star key={k} size={18} className="fill-[oklch(0.82_0.17_85)] text-[oklch(0.82_0.17_85)]" />
               ))}
-              <span className="font-black tabular-nums">5.0</span>
             </div>
-          <p className="text-xs text-muted-foreground">דירוג 5.0 בגוגל · מורה נהיגה באשקלון</p>
+          <p className="text-xs text-muted-foreground">מומלץ בגוגל ובאיזי · מורה נהיגה באשקלון</p>
           </div>
           <h2 className="text-2xl sm:text-3xl font-black text-center mb-2">המלצות תלמידים</h2>
           <p className="text-center text-sm text-muted-foreground mb-8">
