@@ -77,7 +77,7 @@ export const Route = createFileRoute("/")({
           "@type": "FAQPage",
           mainEntity: [
             { "@type": "Question", name: "כמה זמן לוקח להוציא רישיון?", acceptedAnswer: { "@type": "Answer", text: "לרכב (דרגה B) משך הלימוד נע בדרך כלל בין חודשיים ל-4 חודשים. לאופנוע (A / A1 / A2) התהליך מהיר יותר וניתן לסיים גם בתוך שבוע, בהתאם לזמינות וניסיון קודם." } },
-            { "@type": "Question", name: "באיזה אזורים מתקיימים השיעורים?", acceptedAnswer: { "@type": "Answer", text: "לרכב באשקלון והסביבה עם אפשרות איסוף מבית התלמיד בתיאום מראש. לאופנוע במגרש ייעודי בתיאום מראש." } },
+            { "@type": "Question", name: "באיזה אזורים מתקיימים השיעורים?", acceptedAnswer: { "@type": "Answer", text: "לרכב בחולון, בבת ים והסביבה בתיאום מראש. לאופנוע באשקלון והסביבה, במגרש ייעודי בתיאום מראש." } },
             { "@type": "Question", name: "האם אפשר ללמוד גם רכב וגם אופנוע?", acceptedAnswer: { "@type": "Answer", text: "בהחלט! אני מלמד את שני התחומים ואפשר לשלב." } },
             { "@type": "Question", name: "איך קובעים שיעור ראשון?", acceptedAnswer: { "@type": "Answer", text: "פשוט שולחים הודעת וואטסאפ או מתקשרים — ונמצא יחד את הזמן הכי נוח לכם." } },
             { "@type": "Question", name: "איזה דרגות אופנוע אפשר ללמוד?", acceptedAnswer: { "@type": "Answer", text: "ניתן ללמוד את כל דרגות האופנוע: A מגיל 21, A1 ידני/אוטומט מגיל 18, ו-A2 ידני/אוטומט מגיל 16." } },
@@ -91,12 +91,6 @@ export const Route = createFileRoute("/")({
           "@type": "LocalBusiness",
           "@id": "https://hendrive.co.il/#business",
           name: "חן כחלון – מורה נהיגה לאופנוע ורכב באשקלון",
-          review: [
-            { "@type": "Review", author: { "@type": "Person", name: "ליאור מ׳" }, reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" }, reviewBody: "חן הכי סבלני בעולם — עברתי טסט ראשון על רכב אוטומט באשקלון. ממליץ בחום." },
-            { "@type": "Review", author: { "@type": "Person", name: "יובל א׳" }, reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" }, reviewBody: "למדתי אופנוע A2 אצל חן — רישיון ביד מהפעם הראשונה, ציוד חדש ובטוח." },
-            { "@type": "Review", author: { "@type": "Person", name: "נועה ש׳" }, reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" }, reviewBody: "הרגשתי בטוחה מהשיעור הראשון. עברתי טסט ראשון על רכב פרטי." },
-            { "@type": "Review", author: { "@type": "Person", name: "עומר כ׳" }, reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" }, reviewBody: "הוצאתי A1 אצל חן. שיעורים ממוקדים, הכנה אמיתית לטסט — ממליץ בענק על בית הספר לאופנוע באשקלון." },
-          ],
         }),
       },
     ],
