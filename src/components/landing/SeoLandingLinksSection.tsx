@@ -2,7 +2,7 @@ import { ArrowLeft } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 
 const seoLandingLinks = [
-  { to: "/car-lessons-ashkelon", title: "שיעורי רכב באשקלון", desc: "רכב אוטומט חדש והכנה לטסט" },
+  { to: "/car-lessons-holon-bat-yam", title: "שיעורי רכב בחולון ובבת ים", desc: "רכב אוטומט חדש והכנה לטסט" },
   { to: "/motorcycle-lessons-ashkelon", title: "שיעורי אופנוע באשקלון", desc: "כל הדרגות: A, A1, A2 – ידני ואוטומט" },
 ] as const;
 
