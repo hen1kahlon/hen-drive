@@ -7,7 +7,6 @@ import { useSiteSettings, waUrl } from "@/lib/site-settings";
 import { getSafeImageMimeType } from "@/lib/image-upload";
 
 
-const GOOGLE_RATING = 5.0;
 export const GOOGLE_REVIEWS_URL = "https://maps.google.com/?cid=12294889007904145123";
 export const GOOGLE_WRITE_REVIEW_URL = "https://g.page/r/CeM--1xpOKCqEBM/review";
 export const EASY_PAGE_URL = "https://easy.co.il/page/10131206";
@@ -47,7 +46,6 @@ function TrustHeader() {
       </div>
       <div className="flex-1 text-right">
         <div className="flex items-center gap-2 justify-start flex-row-reverse">
-          <span className="text-xl font-black tabular-nums">{GOOGLE_RATING.toFixed(1)}</span>
           <div className="flex gap-0.5">
             {[...Array(5)].map((_, i) => (
               <Star key={i} size={16} className="fill-[#f59e0b] text-[#f59e0b]" />

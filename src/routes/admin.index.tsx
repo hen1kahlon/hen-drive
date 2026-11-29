@@ -67,7 +67,6 @@ function Overview() {
 
       <PushToProduction />
 
-
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         {cards.map((c) => {
           const Icon = c.icon;
@@ -103,13 +102,18 @@ function Overview() {
   );
 }
 
+const IS_STAGING = typeof window !== "undefined" && window.location.hostname.includes("staging");
+
 type PushStatus = "idle" | "pushing" | "success" | "error";
 
 function PushToProduction() {
   const [status, setStatus] = useState<PushStatus>("idle");
   const [result, setResult] = useState<Record<string, unknown> | null>(null);
 
+  if (!IS_STAGING) return null;
+
   const push = async () => {
+    if (!confirm("לדחוף תוכן מהסטייג׳ לפרודקשן?\n\nיועברו: תוכן האתר, ביקורות מאושרות, גלריה, שאלות נפוצות, דרגות רישיון.")) return;
     setStatus("pushing");
     setResult(null);
     try {
@@ -141,7 +145,7 @@ function PushToProduction() {
           <h2 className="font-black text-base">דחוף לפרודקשן</h2>
         </div>
         <p className="text-xs text-muted-foreground">
-          מסנכרן site_settings, גלריה וביקורות מ-staging לאתר החי
+          מסנכרן תוכן האתר, ביקורות מאושרות, גלריה, שאלות נפוצות ודרגות רישיון לאתר החי
         </p>
         {status === "success" && result && (
           <p className="text-xs text-green-400 mt-1 flex items-center gap-1">
