@@ -26,15 +26,15 @@ type Category = {
   icon: typeof Car;
   accent: string;
   interest: string;
-  link: "/car-lessons-ashkelon" | "/motorcycle-lessons-ashkelon";
+  link: "/car-lessons-holon-bat-yam" | "/motorcycle-lessons-ashkelon";
   linkLabel: string;
 };
 
 const ICON_MAP: Record<string, typeof Car> = { Car, Bike, Zap };
 const COLOR_MAP: Record<string, string> = { blue: "#2563eb", orange: "#f97316" };
 const IMAGE_MAP: Record<string, string> = { Car: vehSedan, Bike: vehBikeA, Zap: vehBikeA };
-const LINK_MAP: Record<string, "/car-lessons-ashkelon" | "/motorcycle-lessons-ashkelon"> = {
-  B: "/car-lessons-ashkelon",
+const LINK_MAP: Record<string, "/car-lessons-holon-bat-yam" | "/motorcycle-lessons-ashkelon"> = {
+  B: "/car-lessons-holon-bat-yam",
 };
 
 function cardFromDb(c: LicenseCardItem): Category {
@@ -62,7 +62,7 @@ const FALLBACK_CATEGORIES: Category[] = [
     icon: Car,
     accent: "#2563eb",
     interest: "רכב אוטומט דרגה B",
-    link: "/car-lessons-ashkelon",
+    link: "/car-lessons-holon-bat-yam",
     linkLabel: "כל הפרטים על רכב אוטומט ←",
   },
   {
