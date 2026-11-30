@@ -28,6 +28,8 @@ export type SeoLandingProps = {
   waMessage: string;
   ctaSubline: string;
   slug?: string;
+  /** City / area shown on the page. Defaults to Ashkelon. */
+  area?: string;
   licenseTiers?: { code: string; title: string; image: string; body: string; transmission?: string; waMessage?: string }[];
 };
 
@@ -133,7 +135,7 @@ export default function SeoLanding(initial: SeoLandingProps) {
             </a>
           </div>
           <div className="mt-6 flex flex-wrap justify-center gap-4 text-xs text-muted-foreground">
-            <span className="inline-flex items-center gap-1"><MapPin size={12} /> אשקלון והסביבה</span>
+            <span className="inline-flex items-center gap-1"><MapPin size={12} /> {props.area ?? "אשקלון"} והסביבה</span>
             <span className="inline-flex items-center gap-1"><Star size={12} className="fill-[#FBBC04] text-[#FBBC04]" /> מומלץ בגוגל ובאיזי</span>
             <span className="inline-flex items-center gap-1"><Trophy size={12} /> 95% טסט ראשון</span>
           </div>
@@ -220,11 +222,11 @@ export default function SeoLanding(initial: SeoLandingProps) {
                 <Star key={k} size={18} className="fill-[oklch(0.82_0.17_85)] text-[oklch(0.82_0.17_85)]" />
               ))}
             </div>
-          <p className="text-xs text-muted-foreground">מומלץ בגוגל ובאיזי · מורה נהיגה באשקלון</p>
+          <p className="text-xs text-muted-foreground">מומלץ בגוגל ובאיזי · מורה נהיגה ב{props.area ?? "אשקלון"}</p>
           </div>
           <h2 className="text-2xl sm:text-3xl font-black text-center mb-2">המלצות תלמידים</h2>
           <p className="text-center text-sm text-muted-foreground mb-8">
-            סיפורי הצלחה אמיתיים מאשקלון והסביבה
+            סיפורי הצלחה אמיתיים מ{props.area ?? "אשקלון"} והסביבה
           </p>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {props.reviews.map((r, i) => (
@@ -281,7 +283,7 @@ export default function SeoLanding(initial: SeoLandingProps) {
           <Check size={32} className="mx-auto text-[#25D366] mb-3" />
           <h2 className="text-2xl sm:text-3xl font-black mb-2">{props.ctaSubline}</h2>
           <p className="text-sm text-muted-foreground mb-6">
-            התקשרו או שלחו וואטסאפ לקבלת פרטים ושיריון מקום לשיעור ניסיון באשקלון.
+            התקשרו או שלחו וואטסאפ לקבלת פרטים ושיריון מקום לשיעור ניסיון ב{props.area ?? "אשקלון"}.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <a href={wa} target="_blank" rel="noopener noreferrer"
@@ -396,7 +398,7 @@ function SeoLandingExitIntent({ wa, tel, phoneDisplay }: { wa: string; tel: stri
         ) : (
           <form onSubmit={submit} className="space-y-3">
             <p className="text-xs font-bold text-primary">רגע לפני שיוצאים</p>
-            <h2 className="text-2xl font-black">רוצים הצעה מהירה לשיעור באשקלון?</h2>
+            <h2 className="text-2xl font-black">רוצים הצעה מהירה לשיעור?</h2>
             <p className="text-sm text-muted-foreground">השאירו פרטים או דברו עכשיו בוואטסאפ/טלפון.</p>
             <input value={name} onChange={(e) => setName(e.target.value)} required placeholder="שם מלא" className="w-full rounded-xl border border-white/10 bg-white/[0.05] px-4 py-3 text-sm outline-none focus:border-primary" />
             <input value={phone} onChange={(e) => setPhone(e.target.value)} required placeholder="טלפון" inputMode="tel" className="w-full rounded-xl border border-white/10 bg-white/[0.05] px-4 py-3 text-sm outline-none focus:border-primary" />
@@ -450,7 +452,8 @@ function DeferredExitIntent(props: { wa: string; tel: string; phoneDisplay: stri
   return <SeoLandingExitIntent {...props} />;
 }
 
-export function buildLocalBusinessJsonLd(opts: { serviceName: string; serviceDesc: string; url: string }) {
+export function buildLocalBusinessJsonLd(opts: { serviceName: string; serviceDesc: string; url: string; areaServed?: string[] }) {
+  const areas = opts.areaServed?.length ? opts.areaServed : ["אשקלון"];
   return {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "DrivingSchool"],
@@ -462,12 +465,10 @@ export function buildLocalBusinessJsonLd(opts: { serviceName: string; serviceDes
     image: "https://hendrive.co.il/og-image.jpg",
     address: { "@type": "PostalAddress", addressLocality: "אשקלון", addressRegion: "דרום", addressCountry: "IL" },
     geo: { "@type": "GeoCoordinates", latitude: 31.6688, longitude: 34.5743 },
-    areaServed: [
-      { "@type": "City", name: "אשקלון" },
-    ],
+    areaServed: areas.map((name) => ({ "@type": "City", name })),
     makesOffer: {
       "@type": "Offer",
-      itemOffered: { "@type": "Service", name: opts.serviceName, description: opts.serviceDesc, areaServed: "אשקלון" },
+      itemOffered: { "@type": "Service", name: opts.serviceName, description: opts.serviceDesc, areaServed: areas.join(", ") },
     },
   };
 }

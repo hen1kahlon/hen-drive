@@ -42,7 +42,7 @@ export function Footer() {
             <li><Link to="/motorcycle-license-a2-ashkelon" className="hover:text-foreground">רישיון אופנוע A2</Link></li>
             <li><Link to="/motorcycle-license-a1-ashkelon" className="hover:text-foreground">רישיון אופנוע A1</Link></li>
             <li><Link to="/motorcycle-license-a-ashkelon" className="hover:text-foreground">רישיון אופנוע A</Link></li>
-            <li><Link to="/car-lessons-ashkelon" className="hover:text-foreground">שיעורי רכב אוטומט</Link></li>
+            <li><Link to="/car-lessons-holon-bat-yam" className="hover:text-foreground">שיעורי רכב אוטומט</Link></li>
             <li><Link to="/motorcycle-license-process" className="hover:text-foreground">איך מוציאים רישיון</Link></li>
             <li><a href="https://govforms.gov.il/mw/forms/RishumTheory@mot.gov.il" target="_blank" rel="noopener noreferrer" className="hover:text-foreground">הצהרת בריאות – תחילת התהליך ↗</a></li>
             <li><Link to="/useful-links" className="hover:text-foreground">קישורים שימושיים</Link></li>
