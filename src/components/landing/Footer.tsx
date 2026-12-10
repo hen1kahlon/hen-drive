@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin, Instagram, Facebook } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, Instagram, Facebook } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { useSiteSettings } from "@/lib/site-settings";
 import { LegalLinks } from "@/components/LegalPage";
@@ -55,7 +55,8 @@ export function Footer() {
           <ul className="space-y-3" style={{ color: "rgba(255,255,255,0.6)" }}>
             <li><a href={`tel:${s.contact.phone}`} className="hover:text-foreground inline-flex items-center gap-2"><Phone size={14} className="text-accent" /> {s.contact.phone_display}</a></li>
             <li><a href={`mailto:${s.contact.email}`} className="hover:text-foreground inline-flex items-center gap-2"><Mail size={14} className="text-accent" /> {s.contact.email}</a></li>
-            <li className="inline-flex items-center gap-2"><MapPin size={14} className="text-accent" /> אשקלון והסביבה</li>
+            <li><a href={s.contact.training_map_url} target="_blank" rel="noopener noreferrer" className="hover:text-foreground inline-flex items-start gap-2"><MapPin size={14} className="text-accent mt-0.5 shrink-0" /> מגרש החניה של אשקלונה (פארק המים לשעבר), אשקלון</a></li>
+            <li className="inline-flex items-start gap-2"><Clock size={14} className="text-accent mt-0.5 shrink-0" /> א׳–ה׳ 08:00–20:00 · ו׳ 08:00–14:00</li>
           </ul>
         </div>
         <div>

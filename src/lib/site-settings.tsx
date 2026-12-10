@@ -74,7 +74,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
     phone_intl: "972503250150",
     email: "hendriver12@gmail.com",
     whatsapp_message: "היי חן, הגעתי דרך האתר ואני מעוניין לקבל פרטים על שיעורי נהיגה",
-    training_map_url: "https://www.google.com/maps/search/?api=1&query=מגרש+אימונים+אופנוע+אשקלון",
+    training_map_url: "https://maps.google.com/?cid=12294889007904145123",
     area: "אשקלון והסביבה",
   },
   social: {

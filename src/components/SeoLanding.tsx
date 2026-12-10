@@ -463,8 +463,9 @@ export function buildLocalBusinessJsonLd(opts: { serviceName: string; serviceDes
     telephone: "+972503250150",
     priceRange: "₪₪",
     image: "https://hendrive.co.il/og-image.jpg",
-    address: { "@type": "PostalAddress", addressLocality: "אשקלון", addressRegion: "דרום", addressCountry: "IL" },
-    geo: { "@type": "GeoCoordinates", latitude: 31.6688, longitude: 34.5743 },
+    address: { "@type": "PostalAddress", streetAddress: "מגרש החניה של אשקלונה (פארק המים לשעבר)", addressLocality: "אשקלון", addressRegion: "דרום", addressCountry: "IL" },
+    geo: { "@type": "GeoCoordinates", latitude: 31.6734, longitude: 34.5541 },
+    hasMap: "https://maps.google.com/?cid=12294889007904145123",
     areaServed: areas.map((name) => ({ "@type": "City", name })),
     makesOffer: {
       "@type": "Offer",

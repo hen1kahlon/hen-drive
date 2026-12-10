@@ -90,8 +90,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "robots", content: "index, follow, max-image-preview:large" },
       { name: "geo.region", content: "IL" },
       { name: "geo.placename", content: "Ashkelon" },
-      { name: "geo.position", content: "31.6688;34.5743" },
-      { name: "ICBM", content: "31.6688, 34.5743" },
+      { name: "geo.position", content: "31.6734;34.5541" },
+      { name: "ICBM", content: "31.6734, 34.5541" },
       { property: "og:title", content: "מורה נהיגה אשקלון | חן כחלון — רכב ואופנוע" },
       { property: "og:description", content: "מורה נהיגה מקצועי באשקלון לרכב אוטומט ואופנוע. 95% הצלחה בטסט, 350+ תלמידים, ליווי אישי עד ההצלחה." },
       { property: "og:type", content: "website" },
@@ -126,12 +126,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           areaServed: [
             { "@type": "City", name: "אשקלון" },
           ],
-          address: { "@type": "PostalAddress", addressLocality: "אשקלון", addressRegion: "דרום", addressCountry: "IL" },
-          geo: { "@type": "GeoCoordinates", latitude: 31.6688, longitude: 34.5743 },
+          address: { "@type": "PostalAddress", streetAddress: "מגרש החניה של אשקלונה (פארק המים לשעבר)", addressLocality: "אשקלון", addressRegion: "דרום", addressCountry: "IL" },
+          geo: { "@type": "GeoCoordinates", latitude: 31.6734, longitude: 34.5541 },
+          hasMap: "https://maps.google.com/?cid=12294889007904145123",
           priceRange: "₪₪",
           openingHoursSpecification: [
-            { "@type": "OpeningHoursSpecification", dayOfWeek: ["Sunday","Monday","Tuesday","Wednesday","Thursday"], opens: "07:00", closes: "20:00" },
-            { "@type": "OpeningHoursSpecification", dayOfWeek: "Friday", opens: "07:00", closes: "14:00" },
+            { "@type": "OpeningHoursSpecification", dayOfWeek: ["Sunday","Monday","Tuesday","Wednesday","Thursday"], opens: "08:00", closes: "20:00" },
+            { "@type": "OpeningHoursSpecification", dayOfWeek: "Friday", opens: "08:00", closes: "14:00" },
           ],
           sameAs: [
             "https://www.instagram.com/hen_driver/",
